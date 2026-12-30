@@ -1,0 +1,290 @@
+<mjml>
+  <mj-head>
+
+    <!-- Preview text -->
+    <mj-preview>
+      Discover seasonal recipes, curated playlists, and exclusive wine releases.
+    </mj-preview>
+
+    <mj-font
+      name="Cormorant Garamond"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&display=swap"
+    />
+
+    <!-- Global styles -->
+    <mj-attributes>
+
+      <mj-all
+        font-family="Arial, Helvetica, sans-serif"
+      />
+
+      <mj-section
+        padding="0"
+      />
+
+      <mj-column
+        padding="0"
+      />
+
+      <mj-text
+        font-size="16px"
+        line-height="24px"
+        color="#333333"
+        padding="0"
+      />
+
+      <mj-image
+        padding="0"
+      />
+
+      <mj-button
+        background-color="#495E35"
+        color="#ffffff"
+        font-size="16px"
+        inner-padding="16px 34px"
+        border-radius="6px"
+        letter-spacing="1px"
+      />
+
+    </mj-attributes>
+
+    <mj-style inline="inline">
+      a {
+        text-decoration: none;
+      }
+
+      img {
+        display: block;
+      }
+    </mj-style>
+
+  </mj-head>
+
+  <mj-body background-color="#F5F5F5" width="600px">
+
+    <!-- Header -->
+    <mj-section background-color="#FCFAF2">
+      <mj-column padding="30px">
+        <mj-text
+        font-family="Cormorant Garamond, Georgia, serif"
+        font-size="42px"
+        font-weight="700"
+        align="center"
+        line-height="42px"
+        letter-spacing="2px">
+        Oak &amp; Vine
+        </mj-text>
+        <mj-text
+        font-family="Cormorant Garamond, Georgia, serif"
+        font-size="15px"
+        font-weight="700"
+        align="center"
+        letter-spacing="3px"
+        color="#495E35">
+        NEW ZEALAND
+        </mj-text>
+        <mj-text
+        font-size="46px"
+        line-height="50px"
+        font-family="Cormorant Garamond, Georgia, serif"
+        font-weight="400"
+        align="center">
+            Welcome to our corner of the world.
+        </mj-text>
+        <mj-image src="images/vineyard.jpg" alt="large vineyard" padding-bottom="30px"/>
+        <mj-text 
+        padding="10px 30px">
+            We're delighted to welcome you. From our estate vineyards, we craft wines that celebrate tradition, exceptional vineyards, and unforgettable moments shared around every table.
+        </mj-text>
+        <mj-text
+        padding="10px 30px">
+            Look forward to exclusive wine releases, thoughtfully curated food pairings, seasonal entertaining inspiration, and special offers delivered straight to your inbox.
+        </mj-text>
+        <mj-button href="#"  target="_blank">
+            Learn More
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#FCFAF2">
+        <mj-column
+        padding="20px">
+            <mj-image src="images/recipe.jpg" alt="oil being drizzled over pan of food" />
+        </mj-column>
+        <mj-column padding="20px">
+            <mj-text
+            font-family="Cormorant Garamond, Georgia, serif"
+            font-size="32px"
+            line-height="35px"
+            font-weight="400"
+            padding-bottom="15px">
+                Recipes made for sharing
+            </mj-text>
+            <mj-text>
+                There’s something timeless about bold reds paired with comforting classics. Two of our most popular seasonal favourites are this Slow-roasted Lamb with Potatoes and a rich Brisket Ragu and Pappardelle. Both will bring warmth and flavour to your table – just add good friends and good wine.
+            </mj-text>
+            <mj-button
+            padding-top="20px"
+            href="#"
+             target="_blank">
+                More Recipes
+            </mj-button>
+        </mj-column>
+    </mj-section>
+    <mj-section background-color="#FCFAF2">
+        <mj-column>
+            <mj-image src="images/app.jpg" alt="phone with podcast app opened" 
+             padding="20px"/>
+            <mj-text 
+            padding="10px 30px"
+            font-size="40px"
+            font-family="Cormorant Garamond, Georgia, serif"
+            align="center">
+                Unwind with Oak & Vine
+            </mj-text>
+            <mj-text
+            padding="10px 30px"
+            align="center">
+                Whether you're hosting a dinner party, enjoying a quiet evening by the fire, or celebrating with friends, we've created the perfect playlist to complement every pour. Sit back, relax, and let great wine and great music set the tone.
+            </mj-text> 
+            <mj-button
+            align="center"
+            padding="30px"
+            href="#"
+            target="_blank">
+                Liston Now
+            </mj-button>
+        </mj-column>
+    </mj-section>
+    <mj-section background-color="#495E35">
+        <mj-column>
+            <mj-text
+        font-family="Cormorant Garamond, Georgia, serif"
+        font-size="42px"
+        font-weight="700"
+        color="#FCFAF2"
+        align="center"
+        line-height="42px"
+        letter-spacing="2px"
+        padding-top="50px">
+        Oak &amp; Vine
+        </mj-text>
+        <mj-text
+        font-family="Cormorant Garamond, Georgia, serif"
+        font-size="15px"
+        font-weight="700"
+        padding="20px 0 50px 0"
+        align="center"
+        letter-spacing="3px"
+        color="#FCFAF2">
+        NEW ZEALAND
+        </mj-text>
+        </mj-column>
+    </mj-section>
+    <mj-section
+    background-color="#495E35">
+        <mj-column>
+            <mj-text
+            align="center">
+                <a href="#" target="_blank" style="color:#FCFAF2;text-decoration: none;">OUR ESTATE</a>
+            </mj-text>
+        </mj-column>
+        <mj-column>
+            <mj-text
+            align="center">
+                <a href="#" target="_blank" style="color:#FCFAF2;text-decoration: none;">OUR WINES</a>
+            </mj-text>
+        </mj-column>
+        <mj-column>
+            <mj-text
+            align="center">
+                <a href="#" target="_blank" style="color:#FCFAF2;text-decoration: none;">VISIT US</a>
+            </mj-text>
+            <mj-spacer height="2px"/>
+        </mj-column>
+    </mj-section>
+    <mj-section
+    background-color="#495E35">
+        <mj-column>
+           <mj-social
+  align="center"
+  mode="horizontal"
+  icon-size="30px"
+  padding="30px"
+>
+  <mj-social-element
+    name="facebook"
+    href="https://facebook.com"
+    background-color="#495E35"
+    icon-size="24px"
+    padding="0 6px"
+  />
+
+  <mj-social-element
+    name="instagram"
+    href="https://instagram.com"
+    background-color="#495E35"
+    icon-size="24px"
+    padding="0 6px"
+  />
+
+  <mj-social-element
+    name="pinterest"
+    href="https://pinterest.com"
+    background-color="#495E35"
+    icon-size="24px"
+    padding="0 6px"
+  />
+
+  <mj-social-element
+    name="youtube"
+    href="https://youtube.com"
+    background-color="#495E35"
+    icon-size="24px"
+    padding="0 6px"
+  />
+</mj-social>
+        </mj-column>
+    </mj-section>
+    <mj-section background-color="#495E35">
+        <mj-column>
+            <mj-text color="#FCFAF2"
+            padding="10px 30px"
+            font-size="12px"
+            line-height="18px">
+                You have received this email because you subscribed to receiving Oak & Vine electronic news and offers. You may unsubscribe at any time.
+            </mj-text>
+            <mj-text color="#FCFAF2"
+            padding="20px 30px"
+            font-size="12px"
+            line-height="18px">
+                For details about how your personal information is collected, used, and protected, as well as your privacy rights, please review the Oak & Vine Privacy & Cookies Notice.
+
+Oak & Vine Cellars Ltd is a New Zealand company with a share capital of NZD 2,000,100. Its registered office is located at 12 Vineyard Lane
+Marlborough New Zealand, PO Box 376, New Zealand. The company is registered under No. 271895, GST No. 048-045-812.
+
+Please enjoy our wines responsibly.
+            </mj-text>
+        </mj-column>
+    </mj-section>
+    <mj-section 
+    background-color="#495E35"
+    padding-bottom="20px">
+        <mj-column>
+            <mj-text align="center">
+                <a href="#" target="_blank" 
+                style="color:#FCFAF2; font-size:13px;">View online </a>
+            </mj-text>
+        </mj-column>
+        <mj-column>
+            <mj-text align="center">
+                <a href="#" target="_blank" style="color:#FCFAF2; font-size:13px;">Terms & Conditions </a>
+            </mj-text>
+        </mj-column>
+        <mj-column>
+            <mj-text align="center">
+                <a href="#" target="_blank" style="color:#FCFAF2; font-size:13px;">Privacy & Cookies <br>Notice</a>
+            </mj-text>
+        </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
